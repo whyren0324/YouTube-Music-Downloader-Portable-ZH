@@ -1,0 +1,14 @@
+.vs/
+bin/
+obj/
+dist/
+.portable-cache/
+.portable-app-build/
+size-tests/
+Portable/
+Portable_win-x64.zip
+*.user
+*.suo
+*.lnk
+*.pdb
+Downloads/
